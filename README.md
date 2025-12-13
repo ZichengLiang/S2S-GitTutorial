@@ -1,4 +1,4 @@
-# Git First Year Challenge
+# Git First Year Challenge.
 
 Welcome! This is a hands-on tutorial to help you learn Git from scratch, co-authored by Zicheng and Claude.
 

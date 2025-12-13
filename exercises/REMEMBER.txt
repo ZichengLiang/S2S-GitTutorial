@@ -1,0 +1,59 @@
+- `git status` - See what's changed
+- `git add <file>` - Stage files for commit
+!!! git add .      Stages all changes
+- `git commit -m "message"` - Save a snapshot
+- `git log` - View commit history
+
+###view changes - '
+git diff
+
+### 3. Undo your changes (discard everything you just typed)
+git checkout -- exercises/exercise_2_checkout_reset.txt
+
+git reset  - unstages it chanes remain but you have to satge it agian to commit.
+
+git log --oneline      -to see history then
+git checkout a3f5d21   -to go BACK IN TIME to view how files where at that commit
+git switch main        - back to present
+
+git switch -c (new branch name)
+git switch main
+git branch   (list)
+git merge my0experiment0branch
+git branch -d my-experiment
+
+
+Click the "Fork" button on GitHub to make your own copy of the repository.
+### 2. Clone your fork to your computer
+git clone https://github.com/YOUR-USERNAME/S2S-GitTutorial.git
+
+git push origin fix-typo
+This uploads your branch to your forked repository on GitHub.
+
+**Clone:**
+- Makes a local copy on your computer
+- You can only push if you have write access
+- Use for your own projects
+
+**Fork:**
+- Makes a copy under your GitHub account
+- You can push to your fork anytime
+- Use for contributing to others' projects
+
+Original Repo (ZichengLiang/S2S-GitTutorial)
+    |
+    | Fork (creates copy)
+    ↓
+Your Fork (YourName/S2S-GitTutorial)
+    |
+    | Clone (download to computer)
+    ↓
+Your Computer
+    |
+    | Make changes, commit, push
+    ↓
+Your Fork (updated)
+    |
+    | Create Pull Request
+    ↓
+Original Repo (reviewer merges if approved)
